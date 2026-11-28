@@ -8,6 +8,9 @@
 #include <sstream>
 #include <algorithm>
 #include <fstream>
+#include <charconv>
+#include <string_view>
+#include <system_error>
 
 std::string decodeHexToNumeric(std::variant<std::string, int> hexValue) {
 
@@ -140,9 +143,12 @@ std::string handleLocationCounterIncr(std::variant<std::string, int> currentLoca
     switch (opCodeType) {
         case RESB:
         result = computeTwoHexValues(currentLocation,increment, ADD);
+
         return result;
 
         case RESW:
+        std::cout << "Computation Result for RESW: " << result << std::endl;
+        std::cout << std::endl;
         result = computeTwoHexValues(currentLocation,increment, MULT);
         return result;
 
@@ -176,6 +182,9 @@ bool isSymbolUnique(std::string symbolName)
 void addSymbol(std::string symbolName, std::string locationCounter)
 {
     symbolTable.insert({symbolName, locationCounter});
+    std::cout << "Symbol Added : " << symbolName << "Location Counter: " << locationCounter << std::endl;
+                        std::cout << "****************************************************" << std::endl;
+                        std::cout << std::endl;
 }
 
 void ComputeAndUpdateInstructionAddressModes(Instruction& item) {
@@ -309,32 +318,64 @@ void ComputeAndUpdateInstructionAddressModes(Instruction& item) {
         }
 
         //Handle indirect addressing of operand case
-        else if (typeid(item.operand) == typeid(int)){
+        else if ( item.symbol == "" && typeid(item.operand) == typeid(int)){
             item.n = 1;
             item.i = 1;
+            
             computeInstructionXBPEandTA(item, item.symbol);
         }
-
         //handle 
         else {
             item.n = 1;
             item.i = 1;
-            computeInstructionXBPEandTA(item, item.operand);
+
+            // if (item.operand !== ""){
+                
+            // }
+            auto symbolType = tryParseIntOrString(item.operand);
+
+            std:: cout << symbolType <<  "hehe" << std::endl;
+
+            std::cout << "%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%" << std::endl;
+            std::cout << "%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%" << std::endl;
+            std::cout << "%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%" << std::endl;
+            std::cout << "%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%" << std::endl;
+
+            if (std::holds_alternative<int>(symbolType)){
+                return computeInstructionXBPEandTA(item, item.symbol);
+            }
+            else return computeInstructionXBPEandTA(item, item.operand);
+            // std::holds_alternative<int>(symbolType) ? computeInstructionXBPEandTA(item, item.symbol) : computeInstructionXBPEandTA(item, item.operand);
+            // if ()
+            // computeInstructionXBPEandTA(item, item.symbol);
     }
 
     return;
         }
 
+conditionalType tryParseIntOrString(std::string input) {
+
+    int value = 0;
+    const auto* begin = input.data();
+    const  auto* end = begin + input.size();
+
+    auto [ptr, ec] = std::from_chars(begin, end, value);
+
+    if (ec == std::errc{} && ptr == end){
+        return value;
+    }
+
+    return std::string(input);
+}
 
 void computeInstructionXBPEandTA(Instruction& item, std::string symbol){
             std::string dispHex;
             int dispNumeric;
             std::string symbolLocation;
-            symbol.erase(std::remove(symbol.begin(), symbol.end(), ' '), symbol.end());
+            // symbol.erase(std::remove(symbol.begin(), symbol.end(), ' '), symbol.end());
 
             auto it = symbolTable.find(symbol);
             if (it != symbolTable.end()) {
-                auto it = symbolTable.find(symbol);
                 symbolLocation = it->second;
                 dispHex = computeTwoHexValues(symbolLocation, item.programCounter,SUB);
                 dispNumeric = stoi(decodeHexToNumeric(dispHex));
@@ -358,7 +399,7 @@ void computeInstructionXBPEandTA(Instruction& item, std::string symbol){
 
             }
             else {
-                item.errorFlag = "Referenced a unidentified symbol for adressing.";
+                item.errorFlag += "Referenced a unidentified symbol for adressing; ";
                 }
             return;
 }

@@ -8,9 +8,14 @@ g++ -std=c++17 orchestrator.cpp pass1/pass1.cpp path_helper.cpp -o main
 
 
 
-
+Try this command first 
 g++ -std=c++17 orchestrator.cpp pass1/pass1.cpp intermediate/runIntermediate.cpp intermediate/helpers.cpp path_helper.cpp -o main
 
+
+Try This second if first doesnt work 
+g++ -std=c++17 orchestrator.cpp pass1/pass1.cpp path_helper.cpp \
+  intermediate/runIntermediate.cpp intermediate/helpers.cpp -o main
+./main
 
 
 This is to run the file

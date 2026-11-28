@@ -76,3 +76,5 @@ std::string decodeNumericToHex(int numericValue);
 void readPassOneFile(std::string fileName);
 
 void WriteInstructionsToOutPutFile(std::string outputFileName, std::vector<Instruction> instructions);
+
+conditionalType tryParseIntOrString( std::string value);
