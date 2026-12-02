@@ -134,7 +134,7 @@ static void writeRecord(ofstream &out, const Instruction &r) {
         << "\"programCounter\" : \"" << r.programCounter << "\", "
         << "\"targetFeild\" : \"" << r.targetFeild << "\", "
         << "\"objectCode\" : \"" << r.objectCode << "\", "
-        << "\"format\" : \"" << r.format << "\" },\n\n";
+        << "\"format\" : \"" << r.format << "\" }";
 }
 
 // int main(int argc, char *argv[]) {
@@ -181,6 +181,7 @@ int runPass1(const std::string& sourcePath){
     auto handleLine = [&](const string &text) {
         Instruction rec;
         if (parseLine(text, rec)) {
+            if (count > 0) out << ",\n\n";
             writeRecord(out, rec);
             count++;
         }
@@ -199,7 +200,7 @@ int runPass1(const std::string& sourcePath){
     }
 
     handleLine(line);
-out <<"\n]";
+out << "\n]\n";
     cout << "Wrote " << count << " records to " << outName << "\n";
     return 0;
 }

@@ -34,7 +34,5 @@
 "locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
 
 {"symbol" : "GAMMA", "opCode" : "RESW", "opCodeHexNumber" : "", "operand" : "100", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
-"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
-
-
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" }
 ]

@@ -31,8 +31,7 @@ int runIntermediate(const std::string &sourcePath)
 
     std::string locationCounter;
     std::string startAddress;
-    // const std::string pass1FilePath = inputStem(sourcePath) + "_pass1.json"; 
-    const std::string pass1FilePath = "old/pass1_output.json"; 
+    const std::string pass1FilePath = inputStem(sourcePath) + "_pass1.json";
 
     std::cout << pass1FilePath << "found" << std::endl;
     std::ifstream file(pass1FilePath);
@@ -208,10 +207,10 @@ int runIntermediate(const std::string &sourcePath)
 
     //3.) Set Program Counter
     for (int i = 0; i < vecEnd; i++){
-        Instruction nextItem = readInstructions[i + 1];
-        readInstructions[i].programCounter = nextItem.locationCounter;
-        //at the end last item program counter is end of program 
-        if (i == vecEnd - 1){
+        if (i + 1 < vecEnd) {
+            readInstructions[i].programCounter = readInstructions[i + 1].locationCounter;
+        } else {
+            // The last record points to the end of the assembled program.
             readInstructions[i].programCounter = locationCounter;
         }
     }

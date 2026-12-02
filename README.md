@@ -13,9 +13,16 @@ g++ -std=c++17 orchestrator.cpp pass1/pass1.cpp intermediate/runIntermediate.cpp
 
 
 Try This second if first doesnt work 
-g++ -std=c++17 orchestrator.cpp pass1/pass1.cpp path_helper.cpp \
-  intermediate/runIntermediate.cpp intermediate/helpers.cpp -o main
+g++ -std=c++17 \
+  orchestrator.cpp \
+  pass1/pass1.cpp \
+  intermediate/runIntermediate.cpp \
+  intermediate/helpers.cpp \
+  pass2/pass2.cpp \
+  path_helper.cpp \
+  -o main
 ./main
+
 
 
 This is to run the file

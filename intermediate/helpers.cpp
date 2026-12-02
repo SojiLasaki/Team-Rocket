@@ -334,7 +334,8 @@ void ComputeAndUpdateInstructionAddressModes(Instruction& item) {
             // }
             auto symbolType = tryParseIntOrString(item.operand);
 
-            std:: cout << symbolType <<  "hehe" << std::endl;
+            std::visit([](const auto &value) { std::cout << value; }, symbolType);
+            std::cout << "hehe" << std::endl;
 
             std::cout << "%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%" << std::endl;
             std::cout << "%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%" << std::endl;
@@ -406,7 +407,7 @@ void computeInstructionXBPEandTA(Instruction& item, std::string symbol){
 
 
 void WriteInstructionsToOutPutFile(std::string outputFileName, std::vector<Instruction> instructions){
-    std::ofstream outputFile(outputFileName, std::ios::app);
+    std::ofstream outputFile(outputFileName, std::ios::trunc);
     if (!outputFile.is_open()){
         std::cerr << "Error Could Not Write to Output File Named: " << outputFileName << std::endl;
         return;
