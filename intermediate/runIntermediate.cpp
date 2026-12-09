@@ -31,7 +31,8 @@ int runIntermediate(const std::string &sourcePath)
 
     std::string locationCounter;
     std::string startAddress;
-    const std::string pass1FilePath = inputStem(sourcePath) + "_pass1.json";
+    const std::string pass1FilePath = inputStem(sourcePath) + "_pass1.json"; 
+    // const std::string pass1FilePath = "old/pass1_output.json"; 
 
     std::cout << pass1FilePath << "found" << std::endl;
     std::ifstream file(pass1FilePath);

@@ -22,6 +22,9 @@ g++ -std=c++17 \
   path_helper.cpp \
   -o main
 ./main
+g++ -std=c++17 orchestrator.cpp pass1/pass1.cpp path_helper.cpp \
+  intermediate/runIntermediate.cpp intermediate/helpers.cpp -o main
+./main 
 
 
 

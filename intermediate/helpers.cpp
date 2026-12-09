@@ -334,14 +334,31 @@ void ComputeAndUpdateInstructionAddressModes(Instruction& item) {
             // }
             auto symbolType = tryParseIntOrString(item.operand);
 
-            std::visit([](const auto &value) { std::cout << value; }, symbolType);
-            std::cout << "hehe" << std::endl;
+            // std::visit([](const auto &value) { std::cout << value; }, symbolType);
+            // auto symbolType = tryParseIntOrString(item.operand);
 
-            std::cout << "%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%" << std::endl;
-            std::cout << "%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%" << std::endl;
-            std::cout << "%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%" << std::endl;
-            std::cout << "%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%" << std::endl;
+std::cout << "\n\n"
+          << "************************************************************\n"
+          << "******************** OPERAND TYPE CHECK ********************\n"
+          << "************************************************************\n"
+          << "Original operand: \"" << item.operand << "\"\n";
 
+std::visit([](const auto& value) {
+    using T = std::decay_t<decltype(value)>;
+
+    std::cout << "Parsed value: \"" << value << "\"\n";
+
+    if constexpr (std::is_same_v<T, int>) {
+        std::cout << "Parsed type: int\n";
+    } else {
+        std::cout << "Parsed type: std::string\n";
+    }
+}, symbolType);
+
+std::cout << "************************************************************\n"
+          << "**************** END OPERAND TYPE CHECK ********************\n"
+          << "************************************************************\n\n"
+          << std::endl;
             if (std::holds_alternative<int>(symbolType)){
                 return computeInstructionXBPEandTA(item, item.symbol);
             }
