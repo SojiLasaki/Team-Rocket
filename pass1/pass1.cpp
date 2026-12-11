@@ -11,6 +11,10 @@
 #include <iterator>
 #include <set>
 #include <string>
+#include <sstream>
+#include <unordered_map>
+#include <algorithm>
+#include <vector>
 using namespace std;
 
 #include "pass1.h"
@@ -187,10 +191,11 @@ int runPass1(const std::string& sourcePath){
         }
     };
 
+    vector<string> sourceLines;
     for (size_t k = 0; k < fileText.size(); k++) {
         char c = fileText[k];
         if (c == '\r' || c == '\n') {
-            handleLine(line);
+            sourceLines.push_back(line);
             line.clear();
             if (c == '\r' && k + 1 < fileText.size() && fileText[k + 1] == '\n') k++;
         } else {
@@ -198,8 +203,61 @@ int runPass1(const std::string& sourcePath){
         }
 
     }
+    if (!line.empty()) sourceLines.push_back(line);
 
-    handleLine(line);
+    struct Macro { vector<string> parameters; vector<string> body; };
+    unordered_map<string, Macro> macros;
+    vector<string> expanded;
+    bool definingMacro = false;
+    string macroName;
+    for (const string &sourceLine : sourceLines) {
+        Instruction parsed;
+        if (!parseLine(sourceLine, parsed)) continue;
+        const string op = upper(parsed.opCode);
+        if (definingMacro) {
+            if (op == "MEND") { definingMacro = false; macroName.clear(); }
+            else macros[macroName].body.push_back(sourceLine);
+            continue;
+        }
+        if (op == "MACRO") {
+            definingMacro = true;
+            macroName = upper(parsed.symbol);
+            Macro macro;
+            string arg;
+            stringstream args(parsed.operand);
+            while (getline(args, arg, ',')) {
+                arg.erase(remove_if(arg.begin(), arg.end(), [](unsigned char c){ return isspace(c); }), arg.end());
+                if (!arg.empty()) macro.parameters.push_back(arg);
+            }
+            macros[macroName] = macro;
+            continue;
+        }
+        auto macro = macros.find(op);
+        if (macro == macros.end()) { expanded.push_back(sourceLine); continue; }
+        vector<string> values;
+        string value;
+        stringstream args(parsed.operand);
+        while (getline(args, value, ',')) values.push_back(value);
+        if (values.size() != macro->second.parameters.size()) {
+            cerr << "Error: macro " << op << " expects " << macro->second.parameters.size()
+                 << " arguments, received " << values.size() << "\n";
+            return 1;
+        }
+        bool firstExpansionLine = true;
+        for (string bodyLine : macro->second.body) {
+            for (size_t p = 0; p < values.size(); ++p) {
+                size_t at = 0;
+                while ((at = bodyLine.find(macro->second.parameters[p], at)) != string::npos) {
+                    bodyLine.replace(at, macro->second.parameters[p].size(), values[p]);
+                    at += values[p].size();
+                }
+            }
+            if (firstExpansionLine && !parsed.symbol.empty()) bodyLine = parsed.symbol + "\t" + bodyLine;
+            expanded.push_back(bodyLine);
+            firstExpansionLine = false;
+        }
+    }
+    for (const string &expandedLine : expanded) handleLine(expandedLine);
 out << "\n]\n";
     cout << "Wrote " << count << " records to " << outName << "\n";
     return 0;

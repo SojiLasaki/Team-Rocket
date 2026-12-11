@@ -1,0 +1,128 @@
+[
+
+{"symbol" : "COPY", "opCode" : "START", "opCodeHexNumber" : "", "operand" : "0", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "FIRST", "opCode" : "STL", "opCodeHexNumber" : "", "operand" : "RETADR", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "CLOOP", "opCode" : "CLEAR", "opCodeHexNumber" : "", "operand" : "X", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "CLEAR", "opCodeHexNumber" : "", "operand" : "A", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "CLEAR", "opCodeHexNumber" : "", "operand" : "S", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "+LDT", "opCodeHexNumber" : "", "operand" : "#4096", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "TD", "opCodeHexNumber" : "", "operand" : "=X'F2'", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "JEQ", "opCodeHexNumber" : "", "operand" : "*-3", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "RD", "opCodeHexNumber" : "", "operand" : "=X'F2'", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "COMPR", "opCodeHexNumber" : "", "operand" : "A,S", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "JEQ", "opCodeHexNumber" : "", "operand" : "*+11", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "STCH", "opCodeHexNumber" : "", "operand" : "BUFFER,X", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "TIXR", "opCodeHexNumber" : "", "operand" : "T", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "JLT", "opCodeHexNumber" : "", "operand" : "*-19", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "STX", "opCodeHexNumber" : "", "operand" : "LENGTH", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "LDA", "opCodeHexNumber" : "", "operand" : "LENGTH", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "COMP", "opCodeHexNumber" : "", "operand" : "#0", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "JEQ", "opCodeHexNumber" : "", "operand" : "ENDFIL", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "CLEAR", "opCodeHexNumber" : "", "operand" : "X", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "LDT", "opCodeHexNumber" : "", "operand" : "LENGTH", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "LDCH", "opCodeHexNumber" : "", "operand" : "BUFFER,X", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "TD", "opCodeHexNumber" : "", "operand" : "=X'05'", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "JEQ", "opCodeHexNumber" : "", "operand" : "*-3", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "WD", "opCodeHexNumber" : "", "operand" : "=X'05'", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "TIXR", "opCodeHexNumber" : "", "operand" : "T", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "JLT", "opCodeHexNumber" : "", "operand" : "*-14", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "J", "opCodeHexNumber" : "", "operand" : "CLOOP", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "ENDFIL", "opCode" : "CLEAR", "opCodeHexNumber" : "", "operand" : "X", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "LDT", "opCodeHexNumber" : "", "operand" : "THREE", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "LDCH", "opCodeHexNumber" : "", "operand" : "BUFFER,X", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "TD", "opCodeHexNumber" : "", "operand" : "=X'05'", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "JEQ", "opCodeHexNumber" : "", "operand" : "*-3", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "WD", "opCodeHexNumber" : "", "operand" : "=X'05'", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "TIXR", "opCodeHexNumber" : "", "operand" : "T", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "JLT", "opCodeHexNumber" : "", "operand" : "*-14", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "J", "opCodeHexNumber" : "", "operand" : "@RETADR", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "EOF", "opCode" : "BYTE", "opCodeHexNumber" : "", "operand" : "C'EOF'", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "THREE", "opCode" : "WORD", "opCodeHexNumber" : "", "operand" : "3", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "RETADR", "opCode" : "RESW", "opCodeHexNumber" : "", "operand" : "1", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "LENGTH", "opCode" : "RESW", "opCodeHexNumber" : "", "operand" : "1", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "BUFFER", "opCode" : "RESB", "opCodeHexNumber" : "", "operand" : "4096", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" },
+
+{"symbol" : "", "opCode" : "END", "opCodeHexNumber" : "", "operand" : "FIRST", "operandHexNumber" : "", "n" : "0", "i" : "0", "x" : "0", "b" : "0", "p" : "0", "e" : "0", 
+"locationCounter" : "0", "programCounter" : "0", "targetFeild" : "0", "objectCode" : "0", "format" : "0" }
+]

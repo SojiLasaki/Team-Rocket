@@ -96,6 +96,10 @@ std::string decodeNumericToHex(int numericValue){
     computedStr = ss.str();
     return computedStr;
 }
+
+namespace { long assemblerBaseAddress = -1; }
+void setAssemblerBase(long address) { assemblerBaseAddress = address; }
+void clearAssemblerBase() { assemblerBaseAddress = -1; }
 std::string computeTwoHexValues(std::variant<std::string, int> currentLocation, std::variant<std::string,int> increment, ArthmeticOperation operation){
     int currentLocationdDecoded = std::stoi(decodeHexToNumeric(currentLocation));
     int expressionDecoded = std::stoi(decodeHexToNumeric(increment));
@@ -135,33 +139,11 @@ std::string computeTwoHexValues(std::variant<std::string, int> currentLocation, 
 
 }
 
-std::string handleLocationCounterIncr(std::variant<std::string, int> currentLocation, std::variant<std::string,int> increment,  ByteBasedOpCode opCodeType) {
-
-    int currentLocationdDecoded = std::stoi(decodeHexToNumeric(currentLocation));
-    int expressionDecoded = std::stoi(decodeHexToNumeric(increment));
-    std::string result;
-    switch (opCodeType) {
-        case RESB:
-        result = computeTwoHexValues(currentLocation,increment, ADD);
-
-        return result;
-
-        case RESW:
-        std::cout << "Computation Result for RESW: " << result << std::endl;
-        std::cout << std::endl;
-        result = computeTwoHexValues(currentLocation,increment, MULT);
-        return result;
-
-        case NEITHER:
-        result = computeTwoHexValues(currentLocation,increment, ADD);
-        return result;
-
-        default :
-        std::cout << "Are you mad? You tried Computing a location Counter with Invalid Terms" 
-        << currentLocationdDecoded << " " << opCodeType << " " << expressionDecoded;
-
-
-    }
+std::string handleLocationCounterIncr(std::variant<std::string, int> currentLocation,
+                                      std::variant<std::string, int> byteCount,
+                                      ByteBasedOpCode) {
+    // Both values are hexadecimal strings here; always add the byte count.
+    return computeTwoHexValues(currentLocation, byteCount, ADD);
 }
 
 bool isSymbolUnique(std::string symbolName)
@@ -188,6 +170,17 @@ void addSymbol(std::string symbolName, std::string locationCounter)
 }
 
 void ComputeAndUpdateInstructionAddressModes(Instruction& item) {
+        std::string opcodeName = item.opCode;
+        std::transform(opcodeName.begin(), opcodeName.end(), opcodeName.begin(), [](unsigned char c)
+                       { return std::toupper(c); });
+        if (opcodeName == "RSUB" && item.format == 3 && item.operand.empty()) {
+            item.n = 1;
+            item.i = 1;
+            item.x = item.b = item.p = item.e = 0;
+            item.targetFeild = "0";
+            return;
+        }
+
         std::string symbol;
 
         //Case where format 2 instructions and 2 operands EX: ADDR S,X
@@ -276,27 +269,20 @@ void ComputeAndUpdateInstructionAddressModes(Instruction& item) {
                 return;
 
         }
-        if (!item.operand.empty() && item.operand.find("#") != std::string::npos && item.operand.find("#") == 0){
-            //Will have to handle cases were we are passsed #maxlen
-            //Currenyly only handle #300 cases
+        if (!item.operand.empty() && item.operand.front() == '#'){
             item.n = 0;
             item.i = 1;
-            int operand;
-            std::stringstream ss;
-            std::string computedvalue;
+            const std::string value = item.operand.substr(1);
             try {
-                operand = stoi(item.operand.substr(1));
-                ss << std::hex << operand;
-                computedvalue = ss.str();
-                
+                size_t parsed = 0;
+                long number = std::stol(value, &parsed, 0);
+                if (parsed != value.size()) throw std::invalid_argument("trailing");
+                std::ostringstream out; out << std::hex << number;
+                item.targetFeild = out.str();
+            } catch (...) {
+                computeInstructionXBPEandTA(item, value);
+                if (item.format == 4) item.e = 1;
             }
-            catch (const std::invalid_argument&){
-                
-                item.errorFlag = "Invalid Operand Value" + item.operand;
-                return;
-            }
-            
-            item.targetFeild = computedvalue;
             return;
 
         }
@@ -392,32 +378,59 @@ void computeInstructionXBPEandTA(Instruction& item, std::string symbol){
             std::string symbolLocation;
             // symbol.erase(std::remove(symbol.begin(), symbol.end(), ' '), symbol.end());
 
-            auto it = symbolTable.find(symbol);
-            if (it != symbolTable.end()) {
-                symbolLocation = it->second;
-                dispHex = computeTwoHexValues(symbolLocation, item.programCounter,SUB);
-                dispNumeric = stoi(decodeHexToNumeric(dispHex));
-                std::cout << "Distance Hex " << dispHex << std::endl;
-                std::cout << "Distance Numeric " << dispNumeric << std::endl;
-                
-                if (dispNumeric <= 2047){
+            if (symbol.size() > 1 && symbol[0] == '*') {
+                try {
+                    const long here = std::stol(decodeHexToNumeric(item.locationCounter));
+                    const long delta = std::stol(symbol.substr(1), nullptr, 10);
+                    const long target = here + delta;
+                    std::ostringstream out; out << std::hex << target;
+                    symbol = out.str();
+                } catch (...) { item.errorFlag += "Invalid current-location expression: " + symbol; return; }
+            }
+            auto it = symbolTable.find(item.sectionName.empty() ? symbol : item.sectionName + "::" + symbol);
+            if (it == symbolTable.end()) it = symbolTable.find(symbol);
+            if (it == symbolTable.end() && symbol.find_first_not_of("0123456789abcdefABCDEF") == std::string::npos) {
+                it = symbolTable.end();
+            }
+            if (it != symbolTable.end() || symbol.find_first_not_of("0123456789abcdefABCDEF") == std::string::npos) {
+                symbolLocation = it != symbolTable.end() ? it->second : symbol;
+                if (item.format == 4) {
+                    item.b = 0;
+                    item.p = 0;
+                    item.e = 1;
+                    item.targetFeild = symbolLocation;
+                    return;
+                }
+                const long target = std::stol(decodeHexToNumeric(symbolLocation));
+                const long pc = std::stol(decodeHexToNumeric(item.programCounter));
+                const long displacement = target - pc;
+                dispHex = decodeNumericToHex(static_cast<int>(displacement));
+                dispNumeric = static_cast<int>(displacement);
+                if (dispNumeric >= -2048 && dispNumeric <= 2047){
                     item.p = 1;
                     item.targetFeild = dispHex;
                 }
-
-                else if (dispNumeric <= 4095){
-                    item.b = 1;
-                    item.targetFeild = dispHex;
-                }
-
-                else {
+                else if (item.format == 4) {
                     item.e = 1;
-                    item.targetFeild = dispHex;
+                    item.targetFeild = symbolLocation;
+                } else if (assemblerBaseAddress >= 0 && target - assemblerBaseAddress >= 0 && target - assemblerBaseAddress <= 4095) {
+                    item.b = 1;
+                    item.targetFeild = decodeNumericToHex(static_cast<int>(target - assemblerBaseAddress));
+                } else {
+                    item.errorFlag += "Target is outside format 3 PC-relative range; use format 4 or BASE";
                 }
 
             }
             else {
-                item.errorFlag += "Referenced a unidentified symbol for adressing; ";
+                if (item.format == 4) {
+                    // External references are relocated by a linker. This
+                    // assembler emits a zero addend for the external address.
+                    item.b = item.p = 0;
+                    item.e = 1;
+                    item.targetFeild = "0";
+                } else {
+                    item.errorFlag += "Referenced an undefined symbol: " + symbol + "; ";
+                }
                 }
             return;
 }
@@ -450,7 +463,8 @@ void WriteInstructionsToOutPutFile(std::string outputFileName, std::vector<Instr
         << "\t\t\"targetFeild\" : \"" << instructions[i].targetFeild << "\", " << "\n"
         << "\t\t\"objectCode\" : \"" << instructions[i].objectCode << "\", " << "\n"
         << "\t\t\"format\" : \"" << instructions[i].format << "\", "<< "\n"
-        << "\t\t\"ErrorFlag\" : \"" << instructions[i].errorFlag << "\"\n\t" << instructEnd;
+        << "\t\t\"ErrorFlag\" : \"" << instructions[i].errorFlag << "\", " << "\n"
+        << "\t\t\"sectionName\" : \"" << instructions[i].sectionName << "\"\n\t" << instructEnd;
     }
     outputFile << "]";
 

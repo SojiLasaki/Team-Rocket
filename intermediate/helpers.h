@@ -2,6 +2,8 @@
 #include <iostream>
 
 #include <variant>
+#include <vector>
+#include <unordered_map>
 
 using conditionalType = std::variant<std::string, int>;
 std::string decodeHexToNumeric(conditionalType hexValue);
@@ -44,6 +46,7 @@ std::string handleLocationCounterIncr(conditionalType currentLocation, condition
     std::string objectCode;
     int format = 0;
     std::string errorFlag;
+    std::string sectionName;
     };
 
     enum Pass1LinePropertyName {
@@ -65,6 +68,8 @@ std::string handleLocationCounterIncr(conditionalType currentLocation, condition
                     format
                 };
 void ComputeAndUpdateInstructionAddressModes(Instruction& item);
+void setAssemblerBase(long address);
+void clearAssemblerBase();
 
 
 extern std::unordered_map<std::string, std::string> symbolTable;

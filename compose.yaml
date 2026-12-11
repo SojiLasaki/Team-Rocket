@@ -1,0 +1,12 @@
+services:
+  assembler:
+    image: team-rocket-assembler
+    build: .
+    working_dir: /work
+    user: "$HOST_UID:$HOST_GID"
+    environment:
+      ASSEMBLY_FILE: "$INPUT_FILE"
+    volumes:
+      - type: bind
+        source: "$INPUT_DIR"
+        target: /work
