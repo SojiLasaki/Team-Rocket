@@ -12,3 +12,6 @@ Run
 g++ -std=c++17 main.cpp opcode_table.cpp -o assembler
 
 g++ -std=c++17 main.cpp opcode_table.cpp -o assembler
+
+
+For pass 1, use the template.json file and populate accordingly. Create a list for each line
