@@ -1,0 +1,7 @@
+.git
+build
+**/*.dSYM
+**/main
+**/assembler
+.DS_Store
+.env

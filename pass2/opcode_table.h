@@ -1,4 +1,4 @@
-#ifndef OPCODE_TABLE_H
+        #ifndef OPCODE_TABLE_H
 #define OPCODE_TABLE_H
 
 #include <string>
@@ -11,4 +11,5 @@ struct OpcodeInfo {
 
 extern const std::unordered_map<std::string, OpcodeInfo> opcodeTable;
 
-#endif 
+
+#endif // OPCODE_TABLE_H

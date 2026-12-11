@@ -1,0 +1,3119 @@
+Wrote 51 records to prog_blocks_variant_pass1.json
+prog_blocks_variant_pass1.jsonfound
+
+
+
+---------------------------------------
+Item Count 0
+symbol: COPY
+opCode: START
+opCodeHexNumber: 
+operand: 0
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 1
+symbol: FIRST
+opCode: STL
+opCodeHexNumber: 
+operand: RETADR
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 2
+symbol: CLOOP
+opCode: JSUB
+opCodeHexNumber: 
+operand: RDREC
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 3
+symbol: 
+opCode: LDA
+opCodeHexNumber: 
+operand: LENGTH
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 4
+symbol: 
+opCode: COMP
+opCodeHexNumber: 
+operand: #0
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 5
+symbol: 
+opCode: JEQ
+opCodeHexNumber: 
+operand: ENDFIL
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 6
+symbol: 
+opCode: JSUB
+opCodeHexNumber: 
+operand: WRREC
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 7
+symbol: 
+opCode: J
+opCodeHexNumber: 
+operand: CLOOP
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 8
+symbol: ENDFIL
+opCode: LDA
+opCodeHexNumber: 
+operand: __LITERAL_0
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 9
+symbol: 
+opCode: STA
+opCodeHexNumber: 
+operand: BUFFER
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 10
+symbol: 
+opCode: LDA
+opCodeHexNumber: 
+operand: #3
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 11
+symbol: 
+opCode: STA
+opCodeHexNumber: 
+operand: LENGTH
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 12
+symbol: 
+opCode: JSUB
+opCodeHexNumber: 
+operand: WRREC
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 13
+symbol: 
+opCode: J
+opCodeHexNumber: 
+operand: @RETADR
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 14
+symbol: 
+opCode: USE
+opCodeHexNumber: 
+operand: CDATA
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 15
+symbol: RETADR
+opCode: RESW
+opCodeHexNumber: 
+operand: 1
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 16
+symbol: LENGTH
+opCode: RESW
+opCodeHexNumber: 
+operand: 1
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 17
+symbol: 
+opCode: USE
+opCodeHexNumber: 
+operand: CBLKS
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 18
+symbol: __LITERAL_0
+opCode: BYTE
+opCodeHexNumber: 
+operand: C'END'
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 
+programCounter: 
+targetFeild: 
+objectCode: 
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 19
+symbol: BUFFER
+opCode: RESB
+opCodeHexNumber: 
+operand: 4096
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 20
+symbol: BUFEND
+opCode: EQU
+opCodeHexNumber: 
+operand: *
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 21
+symbol: MAXLEN
+opCode: EQU
+opCodeHexNumber: 
+operand: BUFEND-BUFFER
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 22
+symbol: 
+opCode: USE
+opCodeHexNumber: 
+operand: 
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 23
+symbol: RDREC
+opCode: CLEAR
+opCodeHexNumber: 
+operand: X
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 24
+symbol: 
+opCode: CLEAR
+opCodeHexNumber: 
+operand: A
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 25
+symbol: 
+opCode: CLEAR
+opCodeHexNumber: 
+operand: S
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 26
+symbol: 
+opCode: +LDT
+opCodeHexNumber: 
+operand: #MAXLEN
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 27
+symbol: RLOOP
+opCode: TD
+opCodeHexNumber: 
+operand: INPUT
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 28
+symbol: 
+opCode: JEQ
+opCodeHexNumber: 
+operand: RLOOP
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 29
+symbol: 
+opCode: RD
+opCodeHexNumber: 
+operand: INPUT
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 30
+symbol: 
+opCode: COMPR
+opCodeHexNumber: 
+operand: A,S
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 31
+symbol: 
+opCode: JEQ
+opCodeHexNumber: 
+operand: EXIT
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 32
+symbol: 
+opCode: STCH
+opCodeHexNumber: 
+operand: BUFFER,X
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 33
+symbol: 
+opCode: TIXR
+opCodeHexNumber: 
+operand: T
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 34
+symbol: 
+opCode: JLT
+opCodeHexNumber: 
+operand: RLOOP
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 35
+symbol: EXIT
+opCode: STX
+opCodeHexNumber: 
+operand: LENGTH
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 36
+symbol: 
+opCode: RSUB
+opCodeHexNumber: 
+operand: 
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 37
+symbol: 
+opCode: USE
+opCodeHexNumber: 
+operand: CDATA
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 38
+symbol: INPUT
+opCode: BYTE
+opCodeHexNumber: 
+operand: X'F1'
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 39
+symbol: 
+opCode: USE
+opCodeHexNumber: 
+operand: 
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 40
+symbol: WRREC
+opCode: CLEAR
+opCodeHexNumber: 
+operand: X
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 41
+symbol: 
+opCode: LDT
+opCodeHexNumber: 
+operand: LENGTH
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 42
+symbol: WLOOP
+opCode: TD
+opCodeHexNumber: 
+operand: __LITERAL_1
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 43
+symbol: 
+opCode: JEQ
+opCodeHexNumber: 
+operand: WLOOP
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 44
+symbol: 
+opCode: LDCH
+opCodeHexNumber: 
+operand: BUFFER,X
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 45
+symbol: 
+opCode: WD
+opCodeHexNumber: 
+operand: __LITERAL_1
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 46
+symbol: 
+opCode: TIXR
+opCodeHexNumber: 
+operand: T
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 47
+symbol: 
+opCode: JLT
+opCodeHexNumber: 
+operand: WLOOP
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 48
+symbol: 
+opCode: RSUB
+opCodeHexNumber: 
+operand: 
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 49
+symbol: 
+opCode: USE
+opCodeHexNumber: 
+operand: CDATA
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 50
+symbol: __LITERAL_1
+opCode: BYTE
+opCodeHexNumber: 
+operand: X'05'
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 
+programCounter: 
+targetFeild: 
+objectCode: 
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 51
+symbol: 
+opCode: LTORG
+opCodeHexNumber: 
+operand: 
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+
+
+
+---------------------------------------
+Item Count 52
+symbol: 
+opCode: END
+opCodeHexNumber: 
+operand: FIRST
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+
+
+Symbol: COPYLocation Counter: 0
+****************************************************
+
+
+Symbol Added : COPY::COPYLocation Counter: 0
+****************************************************
+
+Symbol: FIRSTLocation Counter: 0
+****************************************************
+
+
+Symbol Added : COPY::FIRSTLocation Counter: 0
+****************************************************
+
+Symbol: CLOOPLocation Counter: 3
+****************************************************
+
+
+Symbol Added : COPY::CLOOPLocation Counter: 3
+****************************************************
+
+Symbol: ENDFILLocation Counter: 15
+****************************************************
+
+
+Symbol Added : COPY::ENDFILLocation Counter: 15
+****************************************************
+
+Symbol: RETADRLocation Counter: 0
+****************************************************
+
+
+Symbol Added : COPY::RETADRLocation Counter: 0
+****************************************************
+
+Symbol: LENGTHLocation Counter: 3
+****************************************************
+
+
+Symbol Added : COPY::LENGTHLocation Counter: 3
+****************************************************
+
+Symbol: __LITERAL_0Location Counter: 0
+****************************************************
+
+
+Symbol Added : COPY::__LITERAL_0Location Counter: 0
+****************************************************
+
+Symbol: BUFFERLocation Counter: 3
+****************************************************
+
+
+Symbol Added : COPY::BUFFERLocation Counter: 3
+****************************************************
+
+Symbol: BUFENDLocation Counter: 1003
+****************************************************
+
+
+Symbol Added : COPY::BUFENDLocation Counter: 1003
+****************************************************
+
+Symbol: MAXLENLocation Counter: 1003
+****************************************************
+
+
+Symbol Added : COPY::MAXLENLocation Counter: 1003
+****************************************************
+
+Symbol: RDRECLocation Counter: 27
+****************************************************
+
+
+Symbol Added : COPY::RDRECLocation Counter: 27
+****************************************************
+
+Symbol: RLOOPLocation Counter: 31
+****************************************************
+
+
+Symbol Added : COPY::RLOOPLocation Counter: 31
+****************************************************
+
+Symbol: EXITLocation Counter: 47
+****************************************************
+
+
+Symbol Added : COPY::EXITLocation Counter: 47
+****************************************************
+
+Symbol: INPUTLocation Counter: 6
+****************************************************
+
+
+Symbol Added : COPY::INPUTLocation Counter: 6
+****************************************************
+
+Symbol: WRRECLocation Counter: 4d
+****************************************************
+
+
+Symbol Added : COPY::WRRECLocation Counter: 4d
+****************************************************
+
+Symbol: WLOOPLocation Counter: 52
+****************************************************
+
+
+Symbol Added : COPY::WLOOPLocation Counter: 52
+****************************************************
+
+Symbol: __LITERAL_1Location Counter: 7
+****************************************************
+
+
+Symbol Added : COPY::__LITERAL_1Location Counter: 7
+****************************************************
+
+
+==================== SYMBOL TABLE ====================
+  COPY::__LITERAL_1  :  6d
+  COPY::WRREC  :  4d
+  COPY::INPUT  :  6c
+  COPY::COPY  :  0
+  COPY::FIRST  :  0
+  COPY::CLOOP  :  3
+  COPY::RETADR  :  66
+  COPY::ENDFIL  :  15
+  COPY::LENGTH  :  69
+  COPY::RLOOP  :  31
+  COPY::WLOOP  :  52
+  COPY::BUFFER  :  71
+  COPY::MAXLEN  :  1000
+  COPY::BUFEND  :  1071
+  COPY::RDREC  :  27
+  COPY::__LITERAL_0  :  6e
+  COPY::EXIT  :  47
+======================================================
+
+
+
+************************************************************
+******************** OPERAND TYPE CHECK ********************
+************************************************************
+Original operand: "RETADR"
+Parsed value: "RETADR"
+Parsed type: std::string
+************************************************************
+**************** END OPERAND TYPE CHECK ********************
+************************************************************
+
+
+
+
+************************************************************
+******************** OPERAND TYPE CHECK ********************
+************************************************************
+Original operand: "RDREC"
+Parsed value: "RDREC"
+Parsed type: std::string
+************************************************************
+**************** END OPERAND TYPE CHECK ********************
+************************************************************
+
+
+
+
+************************************************************
+******************** OPERAND TYPE CHECK ********************
+************************************************************
+Original operand: "LENGTH"
+Parsed value: "LENGTH"
+Parsed type: std::string
+************************************************************
+**************** END OPERAND TYPE CHECK ********************
+************************************************************
+
+
+
+
+************************************************************
+******************** OPERAND TYPE CHECK ********************
+************************************************************
+Original operand: "ENDFIL"
+Parsed value: "ENDFIL"
+Parsed type: std::string
+************************************************************
+**************** END OPERAND TYPE CHECK ********************
+************************************************************
+
+
+
+
+************************************************************
+******************** OPERAND TYPE CHECK ********************
+************************************************************
+Original operand: "WRREC"
+Parsed value: "WRREC"
+Parsed type: std::string
+************************************************************
+**************** END OPERAND TYPE CHECK ********************
+************************************************************
+
+
+
+
+************************************************************
+******************** OPERAND TYPE CHECK ********************
+************************************************************
+Original operand: "CLOOP"
+Parsed value: "CLOOP"
+Parsed type: std::string
+************************************************************
+**************** END OPERAND TYPE CHECK ********************
+************************************************************
+
+
+
+
+************************************************************
+******************** OPERAND TYPE CHECK ********************
+************************************************************
+Original operand: "__LITERAL_0"
+Parsed value: "__LITERAL_0"
+Parsed type: std::string
+************************************************************
+**************** END OPERAND TYPE CHECK ********************
+************************************************************
+
+
+
+
+************************************************************
+******************** OPERAND TYPE CHECK ********************
+************************************************************
+Original operand: "BUFFER"
+Parsed value: "BUFFER"
+Parsed type: std::string
+************************************************************
+**************** END OPERAND TYPE CHECK ********************
+************************************************************
+
+
+
+
+************************************************************
+******************** OPERAND TYPE CHECK ********************
+************************************************************
+Original operand: "LENGTH"
+Parsed value: "LENGTH"
+Parsed type: std::string
+************************************************************
+**************** END OPERAND TYPE CHECK ********************
+************************************************************
+
+
+
+
+************************************************************
+******************** OPERAND TYPE CHECK ********************
+************************************************************
+Original operand: "WRREC"
+Parsed value: "WRREC"
+Parsed type: std::string
+************************************************************
+**************** END OPERAND TYPE CHECK ********************
+************************************************************
+
+
+
+
+************************************************************
+******************** OPERAND TYPE CHECK ********************
+************************************************************
+Original operand: "INPUT"
+Parsed value: "INPUT"
+Parsed type: std::string
+************************************************************
+**************** END OPERAND TYPE CHECK ********************
+************************************************************
+
+
+
+
+************************************************************
+******************** OPERAND TYPE CHECK ********************
+************************************************************
+Original operand: "RLOOP"
+Parsed value: "RLOOP"
+Parsed type: std::string
+************************************************************
+**************** END OPERAND TYPE CHECK ********************
+************************************************************
+
+
+
+
+************************************************************
+******************** OPERAND TYPE CHECK ********************
+************************************************************
+Original operand: "INPUT"
+Parsed value: "INPUT"
+Parsed type: std::string
+************************************************************
+**************** END OPERAND TYPE CHECK ********************
+************************************************************
+
+
+
+
+************************************************************
+******************** OPERAND TYPE CHECK ********************
+************************************************************
+Original operand: "EXIT"
+Parsed value: "EXIT"
+Parsed type: std::string
+************************************************************
+**************** END OPERAND TYPE CHECK ********************
+************************************************************
+
+
+
+
+************************************************************
+******************** OPERAND TYPE CHECK ********************
+************************************************************
+Original operand: "RLOOP"
+Parsed value: "RLOOP"
+Parsed type: std::string
+************************************************************
+**************** END OPERAND TYPE CHECK ********************
+************************************************************
+
+
+
+
+************************************************************
+******************** OPERAND TYPE CHECK ********************
+************************************************************
+Original operand: "LENGTH"
+Parsed value: "LENGTH"
+Parsed type: std::string
+************************************************************
+**************** END OPERAND TYPE CHECK ********************
+************************************************************
+
+
+
+
+************************************************************
+******************** OPERAND TYPE CHECK ********************
+************************************************************
+Original operand: "LENGTH"
+Parsed value: "LENGTH"
+Parsed type: std::string
+************************************************************
+**************** END OPERAND TYPE CHECK ********************
+************************************************************
+
+
+
+
+************************************************************
+******************** OPERAND TYPE CHECK ********************
+************************************************************
+Original operand: "__LITERAL_1"
+Parsed value: "__LITERAL_1"
+Parsed type: std::string
+************************************************************
+**************** END OPERAND TYPE CHECK ********************
+************************************************************
+
+
+
+
+************************************************************
+******************** OPERAND TYPE CHECK ********************
+************************************************************
+Original operand: "WLOOP"
+Parsed value: "WLOOP"
+Parsed type: std::string
+************************************************************
+**************** END OPERAND TYPE CHECK ********************
+************************************************************
+
+
+
+
+************************************************************
+******************** OPERAND TYPE CHECK ********************
+************************************************************
+Original operand: "__LITERAL_1"
+Parsed value: "__LITERAL_1"
+Parsed type: std::string
+************************************************************
+**************** END OPERAND TYPE CHECK ********************
+************************************************************
+
+
+
+
+************************************************************
+******************** OPERAND TYPE CHECK ********************
+************************************************************
+Original operand: "WLOOP"
+Parsed value: "WLOOP"
+Parsed type: std::string
+************************************************************
+**************** END OPERAND TYPE CHECK ********************
+************************************************************
+
+
+
+
+
+---------------------------------------
+Item Count 0
+symbol: COPY
+opCode: START
+opCodeHexNumber: 
+operand: 0
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 0
+programCounter: 0
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 1
+symbol: FIRST
+opCode: STL
+opCodeHexNumber: 14
+operand: RETADR
+operandHexNumber: 
+n: 1
+i: 1
+x: 0
+b: 0
+p: 1
+e: 0
+locationCounter: 0
+programCounter: 3
+targetFeild: 63
+objectCode: 172063
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 2
+symbol: CLOOP
+opCode: JSUB
+opCodeHexNumber: 48
+operand: RDREC
+operandHexNumber: 
+n: 1
+i: 1
+x: 0
+b: 0
+p: 1
+e: 0
+locationCounter: 3
+programCounter: 6
+targetFeild: 21
+objectCode: 4B2021
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 3
+symbol: 
+opCode: LDA
+opCodeHexNumber: 0
+operand: LENGTH
+operandHexNumber: 
+n: 1
+i: 1
+x: 0
+b: 0
+p: 1
+e: 0
+locationCounter: 6
+programCounter: 9
+targetFeild: 60
+objectCode: 032060
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 4
+symbol: 
+opCode: COMP
+opCodeHexNumber: 28
+operand: #0
+operandHexNumber: 
+n: 0
+i: 1
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 9
+programCounter: c
+targetFeild: 0
+objectCode: 290000
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 5
+symbol: 
+opCode: JEQ
+opCodeHexNumber: 30
+operand: ENDFIL
+operandHexNumber: 
+n: 1
+i: 1
+x: 0
+b: 0
+p: 1
+e: 0
+locationCounter: c
+programCounter: f
+targetFeild: 6
+objectCode: 332006
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 6
+symbol: 
+opCode: JSUB
+opCodeHexNumber: 48
+operand: WRREC
+operandHexNumber: 
+n: 1
+i: 1
+x: 0
+b: 0
+p: 1
+e: 0
+locationCounter: f
+programCounter: 12
+targetFeild: 3b
+objectCode: 4B203B
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 7
+symbol: 
+opCode: J
+opCodeHexNumber: 3c
+operand: CLOOP
+operandHexNumber: 
+n: 1
+i: 1
+x: 0
+b: 0
+p: 1
+e: 0
+locationCounter: 12
+programCounter: 15
+targetFeild: ffffffee
+objectCode: 3F2FEE
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 8
+symbol: ENDFIL
+opCode: LDA
+opCodeHexNumber: 0
+operand: __LITERAL_0
+operandHexNumber: 
+n: 1
+i: 1
+x: 0
+b: 0
+p: 1
+e: 0
+locationCounter: 15
+programCounter: 18
+targetFeild: 56
+objectCode: 032056
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 9
+symbol: 
+opCode: STA
+opCodeHexNumber: c
+operand: BUFFER
+operandHexNumber: 
+n: 1
+i: 1
+x: 0
+b: 0
+p: 1
+e: 0
+locationCounter: 18
+programCounter: 1b
+targetFeild: 56
+objectCode: 0F2056
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 10
+symbol: 
+opCode: LDA
+opCodeHexNumber: 0
+operand: #3
+operandHexNumber: 
+n: 0
+i: 1
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 1b
+programCounter: 1e
+targetFeild: 3
+objectCode: 010003
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 11
+symbol: 
+opCode: STA
+opCodeHexNumber: c
+operand: LENGTH
+operandHexNumber: 
+n: 1
+i: 1
+x: 0
+b: 0
+p: 1
+e: 0
+locationCounter: 1e
+programCounter: 21
+targetFeild: 48
+objectCode: 0F2048
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 12
+symbol: 
+opCode: JSUB
+opCodeHexNumber: 48
+operand: WRREC
+operandHexNumber: 
+n: 1
+i: 1
+x: 0
+b: 0
+p: 1
+e: 0
+locationCounter: 21
+programCounter: 24
+targetFeild: 29
+objectCode: 4B2029
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 13
+symbol: 
+opCode: J
+opCodeHexNumber: 3c
+operand: @RETADR
+operandHexNumber: 
+n: 1
+i: 0
+x: 0
+b: 0
+p: 1
+e: 0
+locationCounter: 24
+programCounter: 27
+targetFeild: 3f
+objectCode: 3E203F
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 14
+symbol: 
+opCode: USE
+opCodeHexNumber: 
+operand: CDATA
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 66
+programCounter: 66
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 15
+symbol: RETADR
+opCode: RESW
+opCodeHexNumber: 
+operand: 1
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 66
+programCounter: 66
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 16
+symbol: LENGTH
+opCode: RESW
+opCodeHexNumber: 
+operand: 1
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 69
+programCounter: 69
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 17
+symbol: 
+opCode: USE
+opCodeHexNumber: 
+operand: CBLKS
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 6e
+programCounter: 6e
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 18
+symbol: __LITERAL_0
+opCode: BYTE
+opCodeHexNumber: 
+operand: C'END'
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 6e
+programCounter: 6e
+targetFeild: 
+objectCode: 454E44
+format: 0
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 19
+symbol: BUFFER
+opCode: RESB
+opCodeHexNumber: 
+operand: 4096
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 71
+programCounter: 71
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 20
+symbol: BUFEND
+opCode: EQU
+opCodeHexNumber: 
+operand: *
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 1071
+programCounter: 1071
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 21
+symbol: MAXLEN
+opCode: EQU
+opCodeHexNumber: 
+operand: BUFEND-BUFFER
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 1071
+programCounter: 1071
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 22
+symbol: 
+opCode: USE
+opCodeHexNumber: 
+operand: 
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 27
+programCounter: 27
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 23
+symbol: RDREC
+opCode: CLEAR
+opCodeHexNumber: b4
+operand: X
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 27
+programCounter: 29
+targetFeild: 010
+objectCode: B410
+format: 2
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 24
+symbol: 
+opCode: CLEAR
+opCodeHexNumber: b4
+operand: A
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 29
+programCounter: 2b
+targetFeild: 000
+objectCode: B400
+format: 2
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 25
+symbol: 
+opCode: CLEAR
+opCodeHexNumber: b4
+operand: S
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 2b
+programCounter: 2d
+targetFeild: 040
+objectCode: B440
+format: 2
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 26
+symbol: 
+opCode: +LDT
+opCodeHexNumber: 74
+operand: #MAXLEN
+operandHexNumber: 
+n: 0
+i: 1
+x: 0
+b: 0
+p: 0
+e: 1
+locationCounter: 2d
+programCounter: 31
+targetFeild: 1000
+objectCode: 75101000
+format: 4
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 27
+symbol: RLOOP
+opCode: TD
+opCodeHexNumber: e0
+operand: INPUT
+operandHexNumber: 
+n: 1
+i: 1
+x: 0
+b: 0
+p: 1
+e: 0
+locationCounter: 31
+programCounter: 34
+targetFeild: 38
+objectCode: E32038
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 28
+symbol: 
+opCode: JEQ
+opCodeHexNumber: 30
+operand: RLOOP
+operandHexNumber: 
+n: 1
+i: 1
+x: 0
+b: 0
+p: 1
+e: 0
+locationCounter: 34
+programCounter: 37
+targetFeild: fffffffa
+objectCode: 332FFA
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 29
+symbol: 
+opCode: RD
+opCodeHexNumber: d8
+operand: INPUT
+operandHexNumber: 
+n: 1
+i: 1
+x: 0
+b: 0
+p: 1
+e: 0
+locationCounter: 37
+programCounter: 3a
+targetFeild: 32
+objectCode: DB2032
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 30
+symbol: 
+opCode: COMPR
+opCodeHexNumber: a0
+operand: A,S
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 3a
+programCounter: 3c
+targetFeild: 04
+objectCode: A004
+format: 2
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 31
+symbol: 
+opCode: JEQ
+opCodeHexNumber: 30
+operand: EXIT
+operandHexNumber: 
+n: 1
+i: 1
+x: 0
+b: 0
+p: 1
+e: 0
+locationCounter: 3c
+programCounter: 3f
+targetFeild: 8
+objectCode: 332008
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 32
+symbol: 
+opCode: STCH
+opCodeHexNumber: 54
+operand: BUFFER,X
+operandHexNumber: 
+n: 1
+i: 1
+x: 1
+b: 0
+p: 1
+e: 0
+locationCounter: 3f
+programCounter: 42
+targetFeild: 2f
+objectCode: 57A02F
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 33
+symbol: 
+opCode: TIXR
+opCodeHexNumber: b8
+operand: T
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 42
+programCounter: 44
+targetFeild: 050
+objectCode: B850
+format: 2
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 34
+symbol: 
+opCode: JLT
+opCodeHexNumber: 38
+operand: RLOOP
+operandHexNumber: 
+n: 1
+i: 1
+x: 0
+b: 0
+p: 1
+e: 0
+locationCounter: 44
+programCounter: 47
+targetFeild: ffffffea
+objectCode: 3B2FEA
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 35
+symbol: EXIT
+opCode: STX
+opCodeHexNumber: 10
+operand: LENGTH
+operandHexNumber: 
+n: 1
+i: 1
+x: 0
+b: 0
+p: 1
+e: 0
+locationCounter: 47
+programCounter: 4a
+targetFeild: 1f
+objectCode: 13201F
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 36
+symbol: 
+opCode: RSUB
+opCodeHexNumber: 4c
+operand: 
+operandHexNumber: 
+n: 1
+i: 1
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 4a
+programCounter: 4d
+targetFeild: 0
+objectCode: 4F0000
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 37
+symbol: 
+opCode: USE
+opCodeHexNumber: 
+operand: CDATA
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 6c
+programCounter: 6c
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 38
+symbol: INPUT
+opCode: BYTE
+opCodeHexNumber: 
+operand: X'F1'
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 6c
+programCounter: 6c
+targetFeild: 0
+objectCode: F1
+format: 0
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 39
+symbol: 
+opCode: USE
+opCodeHexNumber: 
+operand: 
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 4d
+programCounter: 4d
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 40
+symbol: WRREC
+opCode: CLEAR
+opCodeHexNumber: b4
+operand: X
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 4d
+programCounter: 4f
+targetFeild: 010
+objectCode: B410
+format: 2
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 41
+symbol: 
+opCode: LDT
+opCodeHexNumber: 74
+operand: LENGTH
+operandHexNumber: 
+n: 1
+i: 1
+x: 0
+b: 0
+p: 1
+e: 0
+locationCounter: 4f
+programCounter: 52
+targetFeild: 17
+objectCode: 772017
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 42
+symbol: WLOOP
+opCode: TD
+opCodeHexNumber: e0
+operand: __LITERAL_1
+operandHexNumber: 
+n: 1
+i: 1
+x: 0
+b: 0
+p: 1
+e: 0
+locationCounter: 52
+programCounter: 55
+targetFeild: 18
+objectCode: E32018
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 43
+symbol: 
+opCode: JEQ
+opCodeHexNumber: 30
+operand: WLOOP
+operandHexNumber: 
+n: 1
+i: 1
+x: 0
+b: 0
+p: 1
+e: 0
+locationCounter: 55
+programCounter: 58
+targetFeild: fffffffa
+objectCode: 332FFA
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 44
+symbol: 
+opCode: LDCH
+opCodeHexNumber: 50
+operand: BUFFER,X
+operandHexNumber: 
+n: 1
+i: 1
+x: 1
+b: 0
+p: 1
+e: 0
+locationCounter: 58
+programCounter: 5b
+targetFeild: 16
+objectCode: 53A016
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 45
+symbol: 
+opCode: WD
+opCodeHexNumber: dc
+operand: __LITERAL_1
+operandHexNumber: 
+n: 1
+i: 1
+x: 0
+b: 0
+p: 1
+e: 0
+locationCounter: 5b
+programCounter: 5e
+targetFeild: f
+objectCode: DF200F
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 46
+symbol: 
+opCode: TIXR
+opCodeHexNumber: b8
+operand: T
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 5e
+programCounter: 60
+targetFeild: 050
+objectCode: B850
+format: 2
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 47
+symbol: 
+opCode: JLT
+opCodeHexNumber: 38
+operand: WLOOP
+operandHexNumber: 
+n: 1
+i: 1
+x: 0
+b: 0
+p: 1
+e: 0
+locationCounter: 60
+programCounter: 63
+targetFeild: ffffffef
+objectCode: 3B2FEF
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 48
+symbol: 
+opCode: RSUB
+opCodeHexNumber: 4c
+operand: 
+operandHexNumber: 
+n: 1
+i: 1
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 63
+programCounter: 66
+targetFeild: 0
+objectCode: 4F0000
+format: 3
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 49
+symbol: 
+opCode: USE
+opCodeHexNumber: 
+operand: CDATA
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 6d
+programCounter: 6d
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 50
+symbol: __LITERAL_1
+opCode: BYTE
+opCodeHexNumber: 
+operand: X'05'
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 6d
+programCounter: 6d
+targetFeild: 
+objectCode: 05
+format: 0
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 51
+symbol: 
+opCode: LTORG
+opCodeHexNumber: 
+operand: 
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 6e
+programCounter: 6e
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+
+
+
+---------------------------------------
+Item Count 52
+symbol: 
+opCode: END
+opCodeHexNumber: 
+operand: FIRST
+operandHexNumber: 
+n: 0
+i: 0
+x: 0
+b: 0
+p: 0
+e: 0
+locationCounter: 6e
+programCounter: 6e
+targetFeild: 0
+objectCode: 0
+format: 0
+ErrorFlag: 
+
+
+Wrote object code to prog_blocks_variant_object_code.txt
