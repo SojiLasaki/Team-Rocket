@@ -269,10 +269,44 @@ void ComputeAndUpdateInstructionAddressModes(Instruction& item) {
                 return;
 
         }
-        if (!item.operand.empty() && item.operand.front() == '#'){
+        auto trim = [](std::string value) {
+            const auto first = std::find_if_not(value.begin(), value.end(), [](unsigned char ch) {
+                return std::isspace(ch);
+            });
+            const auto last = std::find_if_not(value.rbegin(), value.rend(), [](unsigned char ch) {
+                return std::isspace(ch);
+            }).base();
+            if (first >= last) return std::string();
+            return std::string(first, last);
+        };
+        std::string address = trim(item.operand);
+        const size_t comma = address.find(',');
+        if (comma != std::string::npos) {
+            const std::string base = trim(address.substr(0, comma));
+            const std::string indexRegister = trim(address.substr(comma + 1));
+            std::string normalizedRegister = indexRegister;
+            std::transform(normalizedRegister.begin(), normalizedRegister.end(), normalizedRegister.begin(),
+                           [](unsigned char c) { return std::toupper(c); });
+            if (address.find(',', comma + 1) != std::string::npos ||
+                base.empty() || normalizedRegister != "X") {
+                item.errorFlag += "Invalid indexed operand: " + item.operand;
+                return;
+            }
+            if (base.front() == '#' || base.front() == '@') {
+                item.errorFlag += "Indexed addressing requires simple addressing: " + item.operand;
+                return;
+            }
+            item.n = 1;
+            item.i = 1;
+            item.x = 1;
+            computeInstructionXBPEandTA(item, base);
+            return;
+        }
+
+        if (!address.empty() && address.front() == '#'){
             item.n = 0;
             item.i = 1;
-            const std::string value = item.operand.substr(1);
+            const std::string value = address.substr(1);
             try {
                 size_t parsed = 0;
                 long number = std::stol(value, &parsed, 0);
@@ -287,18 +321,10 @@ void ComputeAndUpdateInstructionAddressModes(Instruction& item) {
 
         }
 
-        else if (!item.operand.empty() && item.operand.find(",") != std::string::npos){
-            item.n = 1;
-            item.i = 1;
-            item.x = 1;
-            symbol = item.operand.substr(0, item.operand.find(","));
-            computeInstructionXBPEandTA(item, symbol);
-        }
-        
-        else if (!item.operand.empty() && item.operand.find("@") != std::string::npos && item.operand.find("@") == 0){
+        else if (!address.empty() && address.front() == '@'){
             item.n = 1;
             item.i = 0;
-            symbol = item.operand.substr(item.operand.find("@") + 1);
+            symbol = address.substr(1);
 
             computeInstructionXBPEandTA(item, symbol);
         }
@@ -318,7 +344,7 @@ void ComputeAndUpdateInstructionAddressModes(Instruction& item) {
             // if (item.operand !== ""){
                 
             // }
-            auto symbolType = tryParseIntOrString(item.operand);
+            auto symbolType = tryParseIntOrString(address);
 
             // std::visit([](const auto &value) { std::cout << value; }, symbolType);
             // auto symbolType = tryParseIntOrString(item.operand);
@@ -327,7 +353,7 @@ std::cout << "\n\n"
           << "************************************************************\n"
           << "******************** OPERAND TYPE CHECK ********************\n"
           << "************************************************************\n"
-          << "Original operand: \"" << item.operand << "\"\n";
+          << "Original operand: \"" << address << "\"\n";
 
 std::visit([](const auto& value) {
     using T = std::decay_t<decltype(value)>;
@@ -348,7 +374,7 @@ std::cout << "************************************************************\n"
             if (std::holds_alternative<int>(symbolType)){
                 return computeInstructionXBPEandTA(item, item.symbol);
             }
-            else return computeInstructionXBPEandTA(item, item.operand);
+            else return computeInstructionXBPEandTA(item, address);
             // std::holds_alternative<int>(symbolType) ? computeInstructionXBPEandTA(item, item.symbol) : computeInstructionXBPEandTA(item, item.operand);
             // if ()
             // computeInstructionXBPEandTA(item, item.symbol);

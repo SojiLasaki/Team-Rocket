@@ -14,9 +14,10 @@
 		"locationCounter" : "0", 
 		"programCounter" : "3", 
 		"targetFeild" : "3", 
-		"objectCode" : "0", 
+		"objectCode" : "6D0003", 
 		"format" : "3", 
-		"ErrorFlag" : ""
+		"ErrorFlag" : "", 
+		"sectionName" : "NONAME"
 	},
 	{
 		"symbol" : "",
@@ -33,9 +34,10 @@
 		"locationCounter" : "3", 
 		"programCounter" : "6", 
 		"targetFeild" : "12c", 
-		"objectCode" : "0", 
+		"objectCode" : "75012C", 
 		"format" : "3", 
-		"ErrorFlag" : ""
+		"ErrorFlag" : "", 
+		"sectionName" : "NONAME"
 	},
 	{
 		"symbol" : "",
@@ -52,9 +54,10 @@
 		"locationCounter" : "6", 
 		"programCounter" : "9", 
 		"targetFeild" : "0", 
-		"objectCode" : "0", 
+		"objectCode" : "050000", 
 		"format" : "3", 
-		"ErrorFlag" : ""
+		"ErrorFlag" : "", 
+		"sectionName" : "NONAME"
 	},
 	{
 		"symbol" : "ADDLP",
@@ -70,10 +73,11 @@
 		"e" : "0", 
 		"locationCounter" : "9", 
 		"programCounter" : "c", 
-		"targetFeild" : "f", 
-		"objectCode" : "0", 
+		"targetFeild" : "d", 
+		"objectCode" : "03A00D", 
 		"format" : "3", 
-		"ErrorFlag" : ""
+		"ErrorFlag" : "", 
+		"sectionName" : "NONAME"
 	},
 	{
 		"symbol" : "",
@@ -89,10 +93,11 @@
 		"e" : "0", 
 		"locationCounter" : "c", 
 		"programCounter" : "f", 
-		"targetFeild" : "42", 
-		"objectCode" : "0", 
+		"targetFeild" : "136", 
+		"objectCode" : "1BA136", 
 		"format" : "3", 
-		"ErrorFlag" : ""
+		"ErrorFlag" : "", 
+		"sectionName" : "NONAME"
 	},
 	{
 		"symbol" : "",
@@ -108,10 +113,11 @@
 		"e" : "0", 
 		"locationCounter" : "f", 
 		"programCounter" : "12", 
-		"targetFeild" : "e1", 
-		"objectCode" : "0", 
+		"targetFeild" : "25f", 
+		"objectCode" : "0FA25F", 
 		"format" : "3", 
-		"ErrorFlag" : ""
+		"ErrorFlag" : "", 
+		"sectionName" : "NONAME"
 	},
 	{
 		"symbol" : "",
@@ -126,11 +132,12 @@
 		"p" : "0", 
 		"e" : "0", 
 		"locationCounter" : "12", 
-		"programCounter" : "15", 
+		"programCounter" : "14", 
 		"targetFeild" : "41", 
-		"objectCode" : "0", 
+		"objectCode" : "9041", 
 		"format" : "2", 
-		"ErrorFlag" : ""
+		"ErrorFlag" : "", 
+		"sectionName" : "NONAME"
 	},
 	{
 		"symbol" : "",
@@ -144,12 +151,13 @@
 		"b" : "0", 
 		"p" : "0", 
 		"e" : "0", 
-		"locationCounter" : "15", 
-		"programCounter" : "18", 
+		"locationCounter" : "14", 
+		"programCounter" : "16", 
 		"targetFeild" : "15", 
-		"objectCode" : "0", 
+		"objectCode" : "A015", 
 		"format" : "2", 
-		"ErrorFlag" : ""
+		"ErrorFlag" : "", 
+		"sectionName" : "NONAME"
 	},
 	{
 		"symbol" : "",
@@ -163,12 +171,13 @@
 		"b" : "0", 
 		"p" : "1", 
 		"e" : "0", 
-		"locationCounter" : "18", 
-		"programCounter" : "1b", 
-		"targetFeild" : "ffffffee", 
-		"objectCode" : "0", 
+		"locationCounter" : "16", 
+		"programCounter" : "19", 
+		"targetFeild" : "fffffff0", 
+		"objectCode" : "3B2FF0", 
 		"format" : "3", 
-		"ErrorFlag" : ""
+		"ErrorFlag" : "", 
+		"sectionName" : "NONAME"
 	},
 	{
 		"symbol" : "ALPHA",
@@ -176,18 +185,19 @@
 		"opCodeHexNumber" : "", 
 		"operand" : "100", 
 		"operandHexNumber" : "", 
-		"n" : "1", 
-		"i" : "1", 
+		"n" : "0", 
+		"i" : "0", 
 		"x" : "0", 
 		"b" : "0", 
-		"p" : "1", 
+		"p" : "0", 
 		"e" : "0", 
-		"locationCounter" : "1b", 
-		"programCounter" : "51", 
-		"targetFeild" : "ffffffca", 
+		"locationCounter" : "19", 
+		"programCounter" : "19", 
+		"targetFeild" : "0", 
 		"objectCode" : "0", 
 		"format" : "0", 
-		"ErrorFlag" : ""
+		"ErrorFlag" : "", 
+		"sectionName" : "NONAME"
 	},
 	{
 		"symbol" : "BETA",
@@ -195,18 +205,19 @@
 		"opCodeHexNumber" : "", 
 		"operand" : "100", 
 		"operandHexNumber" : "", 
-		"n" : "1", 
-		"i" : "1", 
+		"n" : "0", 
+		"i" : "0", 
 		"x" : "0", 
 		"b" : "0", 
-		"p" : "1", 
+		"p" : "0", 
 		"e" : "0", 
-		"locationCounter" : "51", 
-		"programCounter" : "f3", 
-		"targetFeild" : "ffffff5e", 
+		"locationCounter" : "145", 
+		"programCounter" : "145", 
+		"targetFeild" : "0", 
 		"objectCode" : "0", 
 		"format" : "0", 
-		"ErrorFlag" : ""
+		"ErrorFlag" : "", 
+		"sectionName" : "NONAME"
 	},
 	{
 		"symbol" : "GAMMA",
@@ -214,17 +225,18 @@
 		"opCodeHexNumber" : "", 
 		"operand" : "100", 
 		"operandHexNumber" : "", 
-		"n" : "1", 
-		"i" : "1", 
+		"n" : "0", 
+		"i" : "0", 
 		"x" : "0", 
 		"b" : "0", 
-		"p" : "1", 
+		"p" : "0", 
 		"e" : "0", 
-		"locationCounter" : "f3", 
-		"programCounter" : "2d9", 
-		"targetFeild" : "fffffe1a", 
+		"locationCounter" : "271", 
+		"programCounter" : "271", 
+		"targetFeild" : "0", 
 		"objectCode" : "0", 
 		"format" : "0", 
-		"ErrorFlag" : ""
+		"ErrorFlag" : "", 
+		"sectionName" : "NONAME"
 	}
 ]

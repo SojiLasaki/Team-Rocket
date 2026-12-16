@@ -23,7 +23,14 @@ For example:
 
 ```sh
 ./run-assembler.sh "/Users/your-name/Downloads/code/basics.txt"
-```
+./run-assembler.sh "/Users/oluwasojilasaki/Downloads/code/Team-Rocket/functions.txt"
+./run-assembler.sh "/Users/oluwasojilasaki/Downloads/code/Team-Rocket/literals.txt"
+./run-assembler.sh "/Users/oluwasojilasaki/Downloads/code/Team-Rocket/macros.txt"
+99x```
+
+
+for basics
+./run-assembler.sh "/Users/oluwasojilasaki/Downloads/code/Team-Rocket/basic.txt"
 
 You can also run the script without a file path. It will ask you for the path:
 
